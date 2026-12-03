@@ -200,3 +200,18 @@ header { position: relative; }
 .historical-issues summary { cursor: pointer; font-weight: 700; color: #7e2833; }
 .historical-issues ul { margin-bottom: 0; padding-left: 22px; line-height: 1.7; overflow-wrap: anywhere; }
 
+.signup-banner { position: fixed; right: 20px; bottom: 20px; z-index: 20; width: min(390px, calc(100vw - 24px)); max-height: calc(100vh - 24px); overflow: auto; padding: 23px; border: 1px solid #dfe4ed; border-radius: 20px; background: #fff; box-shadow: 0 18px 55px rgba(24,35,58,.24); }
+.signup-banner h2 { font-size: 1.15rem; padding-right: 28px; }
+.signup-banner p { line-height: 1.5; color: #536078; }
+.signup-banner form { display: grid; gap: 12px; }
+.signup-banner form > label { margin-top: 2px; }
+.signup-banner .signup-close { position: absolute; top: 10px; right: 10px; min-height: 38px; width: 38px; padding: 0; background: transparent; color: #536078; font-size: 1.5rem; }
+.signup-banner .signup-consent { display: flex; align-items: flex-start; gap: 9px; font-size: .82rem; line-height: 1.5; font-weight: 400; }
+.signup-banner .signup-consent input { flex: 0 0 18px; width: 18px; min-height: 18px; margin: 2px 0 0; }
+.signup-banner .signup-later { min-height: 34px; background: transparent; color: #536078; }
+.signup-banner .signup-status { margin: 0; font-size: .85rem; }
+.signup-banner .signup-trap { position: absolute; width: 1px; height: 1px; overflow: hidden; opacity: 0; pointer-events: none; }
+@media (max-width: 560px) { .signup-banner { left: 12px; right: 12px; bottom: 12px; width: auto; } }
+.signup-banner[hidden], .signup-banner [hidden] { display: none; }
+
+

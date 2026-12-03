@@ -92,7 +92,23 @@
       <section id="historical-results" class="results" aria-label="Coincidencias históricas"></section>
     </div>
   </main>
+  <aside id="signup-banner" class="signup-banner" aria-label="Recibir Bocmi por correo" hidden>
+    <button id="signup-close" class="signup-close" type="button" aria-label="Cerrar aviso">×</button>
+    <h2>¿Quieres recibir Bocmi por correo?</h2>
+    <p>Recibe cada día laborable una selección de publicaciones relevantes del BOCM.</p>
+    <form id="signup-form">
+      <label for="signup-email">Tu correo electrónico</label>
+      <input id="signup-email" name="email" type="email" autocomplete="email" maxlength="254" required placeholder="nombre@empresa.es">
+      <div class="signup-trap" aria-hidden="true"><label for="signup-website">Sitio web</label><input id="signup-website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+      <label class="signup-consent" for="signup-consent"><input id="signup-consent" name="consent" type="checkbox" required> Solicito que me contacten para gestionar el alta en los correos de Bocmi.</label>
+      <button id="signup-submit" type="submit">Solicitar el alta</button>
+      <button id="signup-later" class="signup-later" type="button">Ahora no</button>
+      <p id="signup-status" class="signup-status" role="status" aria-live="polite"></p>
+    </form>
+  </aside>
   <script type="module" src="app.js"></script>
+  <script type="module" src="signup.js"></script>
 </body>
 </html>
+
 

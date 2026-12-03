@@ -5,7 +5,8 @@
   "type": "module",
   "dependencies": {
     "@vercel/functions": "3.10.6",
-    "cheerio": "^1.0.0"
+    "cheerio": "^1.0.0",
+    "nodemailer": "^10.6.1"
   },
   "engines": {
     "node": ">=20.18.1"
